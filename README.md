@@ -1,3 +1,5 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0-draft/.github/main/images/marks/why-hackers-dont-get-caught-dark.png"><img alt="" src="https://raw.githubusercontent.com/0-draft/.github/main/images/marks/why-hackers-dont-get-caught-light.png" width="96"></picture>
+
 # why-hackers-dont-get-caught
 
 [日本語](README.ja.md)
